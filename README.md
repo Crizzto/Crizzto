@@ -56,7 +56,7 @@ const crizzto = {
 | proyecto | qué hace |
 |---|---|
 | 🎨 [**lienzo**](https://github.com/Crizzto/lienzo) | personaliza Windows 11 como los *rices* de Linux: fondos animados, barra propia y widgets |
-| 🌽 [**maya-traductor**](https://github.com/Crizzto/maya-traductor) | traductor maya yucateco ↔ español (Flask + React) |
+| 🌽 [**traductormaya**](https://github.com/Crizzto/traductormaya) | traductor maya yucateco ↔ español (Flask + React) |
 | 🐾 [**mascota-ia**](https://github.com/Crizzto/mascota-ia) | mascota de escritorio creada desde cualquier imagen, con IA (Claude / Gemini) |
 | 🛡️ [**privacy-shield**](https://github.com/Crizzto/privacy-shield) | anti-mirones 100% local: detecta si alguien ve tu pantalla y la protege |
 | 🏠 [**PlanosIA**](https://github.com/Crizzto/PlanosIA) | genera planos arquitectónicos completos para AutoCAD |
