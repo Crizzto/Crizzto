@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2600&pause=700&color=FF006E&center=true&vCenter=true&width=720&height=50&lines=hola%2C+soy+Crizzto+%F0%9F%91%8B;si+se+puede+automatizar...;...lo+automatizo+%E2%9A%A1;juegos+%C2%B7+IA+%C2%B7+apps+de+escritorio;c%C3%B3digo+con+sabor+%F0%9F%8C%B6%EF%B8%8F" alt="hola, soy Crizzto" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2600&pause=700&color=FF006E&center=true&vCenter=true&width=720&height=50&lines=hola%2C+soy+Crizzto+%F0%9F%91%8B;si+se+puede+automatizar...;...lo+automatizo+%E2%9A%A1;juegos+%C2%B7+apps+%C2%B7+scripts+raros;c%C3%B3digo+con+sabor+%F0%9F%8C%B6%EF%B8%8F" alt="hola, soy Crizzto" />
 
 **🪩 bienvenidx al perfil más intenso de GitHub 🪩**
 
@@ -12,12 +12,12 @@
 
 ### 🎤 quién es este
 
-> estudiante de día, programador de noche y gato ejecutivo **siempre** 🐱💼
-> si algo se repite más de dos veces, ya le estoy haciendo un script.
-> hago juegos, apps de escritorio con IA y herramientas para que el **maya** viva también en el código 🌽
+> estudiante de día, programador de noche y gato ejecutivo **siempre** 🐱💼<br>
+> si algo se repite más de dos veces, ya le estoy haciendo un script.<br>
+> hago juegos, apps de escritorio y herramientas para que el **maya** viva también en el código 🌽
 
 ```diff
-+ cosas que me prenden:   automatizar, juegos raros, IA, apps que nadie pidió pero todos usan
++ cosas que me prenden:   automatizar, juegos raros, apps que nadie pidió pero todos usan
 - cosas que me apagan:    hacer lo mismo dos veces, el CSS que no centra
 ! estado actual:          compilando ideas a las 3 a.m. ☕
 ```
@@ -36,8 +36,6 @@
 <img src="https://img.shields.io/badge/React_Native-ff006e?style=for-the-badge&logo=react&logoColor=white" />
 <img src="https://img.shields.io/badge/Expo-fb5607?style=for-the-badge&logo=expo&logoColor=white" />
 <img src="https://img.shields.io/badge/Cisco-ffbe0b?style=for-the-badge&logo=cisco&logoColor=black" />
-<img src="https://img.shields.io/badge/Claude-8338ec?style=for-the-badge&logo=anthropic&logoColor=white" />
-<img src="https://img.shields.io/badge/Gemini-3a86ff?style=for-the-badge&logo=googlegemini&logoColor=white" />
 
 </div>
 
@@ -48,7 +46,7 @@
 | # | track | de qué va |
 |:-:|---|---|
 | 01 | 🎨 [**lienzo**](https://github.com/Crizzto/lienzo) | windows 11 pero con flow de rice de linux: fondos animados, barra propia y widgets |
-| 02 | 🐾 [**mascota-ia**](https://github.com/Crizzto/mascota-ia) | le das una foto y te hace una mascota de escritorio que piensa (Claude / Gemini) |
+| 02 | 🐾 [**mascota-ia**](https://github.com/Crizzto/mascota-ia) | le das una foto y te hace una mascota de escritorio con personalidad propia |
 | 03 | 🛡️ [**privacy-shield**](https://github.com/Crizzto/privacy-shield) | si alguien chismea tu pantalla, la tapa. 100% offline, cero video guardado |
 | 04 | 🏠 [**PlanosIA**](https://github.com/Crizzto/PlanosIA) | planos completos para AutoCAD sin sufrir |
 | 05 | 📦 [**explica-repo**](https://github.com/Crizzto/explica-repo) | le pasas un repo y te dice qué hace y por dónde empezar a leer |
@@ -78,7 +76,17 @@
 
 </div>
 
-<!-- REDES -->
+---
+
+### 📞 llámame (o no)
+
+<div align="center">
+
+<a href="https://www.instagram.com/criz.zzto/"><img src="https://img.shields.io/badge/@criz.zzto-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+<a href="https://www.tiktok.com/@crizzztoferxd"><img src="https://img.shields.io/badge/@crizzztoferxd-000000?style=for-the-badge&logo=tiktok&logoColor=white" /></a>
+<a href="https://www.facebook.com/profile.php?id=100026139994110"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
+
+</div>
 
 ---
 
