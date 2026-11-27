@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2600&pause=700&color=FF006E&center=true&vCenter=true&width=720&height=50&lines=hola%2C+soy+Crizzto+%F0%9F%91%8B;si+se+puede+automatizar...;...lo+automatizo+%E2%9A%A1;juegos+%C2%B7+apps+%C2%B7+scripts+raros;c%C3%B3digo+con+sabor+%F0%9F%8C%B6%EF%B8%8F" alt="hola, soy Crizzto" />
 
-**🪩 bienvenidx al perfil más intenso de GitHub 🪩**
+**🪩 bienvenido**
 
 </div>
 
@@ -12,7 +12,7 @@
 
 ### 🎤 quién es este
 
-> estudiante de día, programador de noche y gato ejecutivo **siempre** 🐱💼<br>
+> estudiante de día, programador de noche <br>
 > si algo se repite más de dos veces, ya le estoy haciendo un script.<br>
 > hago juegos, apps de escritorio y herramientas para que el **maya** viva también en el código 🌽
 
@@ -24,7 +24,7 @@
 
 ---
 
-### 💅 lo que sé hacer (según yo)
+###  lo que sé hacer (según yo)
 
 <div align="center">
 
@@ -78,7 +78,6 @@
 
 ---
 
-### 📞 llámame (o no)
 
 <div align="center">
 
