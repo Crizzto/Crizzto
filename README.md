@@ -57,7 +57,21 @@ const crizzto = {
 |---|---|
 | 🎨 [**lienzo**](https://github.com/Crizzto/lienzo) | personaliza Windows 11 como los *rices* de Linux: fondos animados, barra propia y widgets |
 | 🌽 [**maya-traductor**](https://github.com/Crizzto/maya-traductor) | traductor maya yucateco ↔ español (Flask + React) |
+| 🐾 [**mascota-ia**](https://github.com/Crizzto/mascota-ia) | mascota de escritorio creada desde cualquier imagen, con IA (Claude / Gemini) |
+| 🛡️ [**privacy-shield**](https://github.com/Crizzto/privacy-shield) | anti-mirones 100% local: detecta si alguien ve tu pantalla y la protege |
+| 🏠 [**PlanosIA**](https://github.com/Crizzto/PlanosIA) | genera planos arquitectónicos completos para AutoCAD |
+| 📦 [**explica-repo**](https://github.com/Crizzto/explica-repo) | le pasas un repo y te explica qué hace y por dónde empezar a leer |
+| 📶 [**hotspot-ligero**](https://github.com/Crizzto/hotspot-ligero) | hotspot Wi-Fi WPA2 en un solo .exe de menos de 100 KB |
+| 👗 [**mi-closet-digital**](https://github.com/Crizzto/mi-closet-digital) | clóset digital para armar outfits |
 | 🛍️ [**tiendaartesana**](https://github.com/Crizzto/tiendaartesana) | tienda de artesanías con Node y pagos con PayPal |
+
+### 🎮 juegos
+
+| juego | vibe |
+|---|---|
+| ⚔️ [**odisea-castlevania**](https://github.com/Crizzto/odisea-castlevania) | plataformas 2D ambientado en La Odisea |
+| 👻 [**turno-de-madrugada**](https://github.com/Crizzto/turno-de-madrugada) | terror: 30 noches de recepcionista en el Hotel Las Ánimas |
+| 🃏 [**mandato-2075**](https://github.com/Crizzto/mandato-2075) | cartas y decisiones en el año 2075 |
 
 ### 📊 stats
 
